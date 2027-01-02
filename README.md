@@ -45,4 +45,4 @@ npm run fix    # Format and fix issues
 
 ## License
 
-[MIT License](LICENSE) © 2026 Friedinger
+This project is licensed under the [MIT License](LICENSE).
